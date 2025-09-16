@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Bouncing Name</title>
+  <style>
+    body {
+      margin: 0;
+      overflow: hidden;
+      background: #f0f0f0;
+    }
+
+    #bouncingName {
+      position: absolute;
+      font-size: 40px;
+      font-weight: bold;
+      color: #0077ff;
+      animation: bounce 15s linear infinite;
+    }
+
+    @keyframes bounce {
+      0%   { top: 0; left: 0; }
+      25%  { top: 0; left: calc(100% - 200px); }
+      50%  { top: calc(100% - 50px); left: calc(100% - 200px); }
+      75%  { top: calc(100% - 50px); left: 0; }
+      100% { top: 0; left: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div id="bouncingName">K h a l i l</div>
+</body>
+</html>
